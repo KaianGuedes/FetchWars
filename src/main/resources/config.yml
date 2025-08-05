@@ -1,0 +1,58 @@
+# Os itens que podem ser usados como quest
+items:
+  - DIAMOND
+  - OBSIDIAN
+  - ANVIL
+  - ENCHANTING_TABLE
+  - GOLDEN_APPLE
+  - BOOKSHELF
+  - BOW
+  - ARROW
+  - WATER_BUCKET
+  - LAVA_BUCKET
+  - FLINT_AND_STEEL
+  - TNT
+  - FIRE_CHARGE
+  - COOKED_BEEF
+  - COOKED_PORKCHOP
+  - COOKED_CHICKEN
+  - COOKED_MUTTON
+  - CLAY
+  - BRICKS
+  - GLASS
+  - MAP
+  - COMPASS
+  - CLOCK
+  - GLOW_INK_SAC
+  - HONEY_BOTTLE
+  - CAMPFIRE
+  - NAME_TAG
+  - SPYGLASS
+  - TINTED_GLASS
+
+area:
+  world_border_size: 800
+  new_area_radius: 1000
+
+npc:
+  name: '&aFiscal'
+
+game:
+  # Modo do jogo:
+  # ROUNDS = O jogo tem uma quantidade fixa de rounds. Quem ganhar mais rounds vence.
+  # BEST_OF = O jogo é uma "melhor de X". O primeiro time a alcançar o número de pontos necessário vence.
+  mode: BEST_OF
+
+  # Se estiver em BEST_OF, define quantas vitórias são necessárias para vencer.
+  best_of_amount: 7
+
+  # Se estiver em ROUNDS, define quantos rounds totais acontecerão.
+  rounds_amount: 11
+
+  # Define se os jogadores recebem dano:
+  # true = Jogadores recebem dano normalmente (queda, players, mobs, fogo, etc.) e podem até mesmo morrer.
+  # false = Jogadores ainda recebem o hit (knockback, som), mas não perdem vida (o dano é 0).
+  damage_enabled: false
+
+  start_delay: 10
+  intermission_time: 20

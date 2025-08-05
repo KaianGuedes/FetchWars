@@ -1,0 +1,8 @@
+name: FetchWars
+version: ${version}
+main: dev.war.fetchwars.FetchWars
+api-version: '1.21'
+commands:
+  fw:
+    description: Comando principal do Fetch Wars
+    usage: /fw
